@@ -7,7 +7,7 @@ The Modified Cepstrum is implemented. A qualitative assessment on the pitch erro
             ->SNAC
             
         
-    ##ONSET
+##ONSET
         The test on a dual set of pitch windows were not successful. It consisted in using the a short window and a long window 
             performing both a sliding pitch estimation. When the short estimation differs from the long one a note should occur.
         
