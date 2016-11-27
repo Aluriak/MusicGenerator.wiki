@@ -8,7 +8,7 @@ Using this algorithm on the main.m lead in a bad estimation of pitch for high no
           
         
 ##ONSET  
-        The test on a dual set of pitch windows were not successful. It consisted in using the a short window and a long window performing both a sliding pitch estimation. When the short estimation differs from the long one a note should occur.  
+The test on a dual set of pitch windows were not successful. It consisted in using the a short window and a long window performing both a sliding pitch estimation. When the short estimation differs from the long one a note should occur.  
         
 Using an energy method the results seem to be accurate with few trial and error parameters selection. It performs well on them test with the program OnsetAlgoTest.m, however when the density of note become high, errors are occuring.  
 It also not a versatile method as parameters are set by trial and error.  
