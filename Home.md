@@ -1,6 +1,6 @@
 # DSP STATE OF THE ART
-    ##PITCH DETECTION
-        The Modified Cepstrum is implemented. A qualitative assessment on the pitch error is performed with the program
+##PITCH DETECTION
+The Modified Cepstrum is implemented. A qualitative assessment on the pitch error is performed with the program
             OnsetAlgoTest.m which uses a set of piano notes from midi 23 to 107.
             It can be seen that it perform bad after ~87.
             Using this algorithm on the main.m lead in a bad estimation of pitch for high notes which are present in the test.
